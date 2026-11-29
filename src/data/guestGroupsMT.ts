@@ -306,4 +306,13 @@ export const guestGroupsMT: GuestGroup[] = [
       { id: 'mt-francisco', name: 'Francisco' },
     ],
   },
+  {
+    id: 'mt-douglas-patricia',
+    label: 'Douglas e Patrícia',
+    eventId: 'churrasco-mt',
+    guests: [
+      { id: 'mt-douglas', name: 'Douglas' },
+      { id: 'mt-patricia', name: 'Patrícia' },
+    ],
+  },
 ]
