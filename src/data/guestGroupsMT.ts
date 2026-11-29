@@ -73,7 +73,7 @@ export const guestGroupsMT: GuestGroup[] = [
     label: 'Ozolina',
     eventId: 'churrasco-mt',
     guests: [
-      { id: 'mt-ozolina', name: 'Ozolina', nicknames: ['izonlina'] },
+      { id: 'mt-ozolina', name: 'Ozolina', nicknames: ['izolina', 'isolina', 'osolina'] },
     ],
   },
   {
@@ -228,11 +228,11 @@ export const guestGroupsMT: GuestGroup[] = [
   },
   {
     id: 'mt-vagner-duda',
-    label: 'Vagner e Duda',
+    label: 'Vagner e Eduarda',
     eventId: 'churrasco-mt',
     guests: [
       { id: 'mt-vagner', name: 'Vagner' },
-      { id: 'mt-duda', name: 'Duda' },
+      { id: 'mt-duda', name: 'Maria Eduarda', nicknames: ['duda', 'eduarda'] },
     ],
   },
   {
