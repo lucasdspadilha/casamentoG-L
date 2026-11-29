@@ -186,9 +186,6 @@ export const guestGroupsMT: GuestGroup[] = [
     guests: [
       { id: 'mt-elen-naiara', name: 'Elen Naiara' },
       { id: 'mt-cleiton', name: 'Cleiton' },
-      { id: 'mt-elen-crianca-1', name: 'Criança 1', isChildPlaceholder: true },
-      { id: 'mt-elen-crianca-2', name: 'Criança 2', isChildPlaceholder: true },
-      { id: 'mt-elen-crianca-3', name: 'Criança 3', isChildPlaceholder: true },
     ],
   },
   {
@@ -274,12 +271,9 @@ export const guestGroupsMT: GuestGroup[] = [
     id: 'mt-fabiano-isadoria-familia',
     label: 'Fabiano, Isadoria e família',
     eventId: 'churrasco-mt',
-    // TODO: confirmar quantas crianças. Placeholder com 2 por ora.
     guests: [
       { id: 'mt-fabiano', name: 'Fabiano' },
       { id: 'mt-isadoria', name: 'Isadoria' },
-      { id: 'mt-fabiano-crianca-1', name: 'Criança 1', isChildPlaceholder: true },
-      { id: 'mt-fabiano-crianca-2', name: 'Criança 2', isChildPlaceholder: true },
     ],
   },
   {
